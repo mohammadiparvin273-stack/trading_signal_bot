@@ -1,46 +1,44 @@
 {
   "BTC/USDT::1h": {
-    "signal_id": "3f49947b",
-    "timestamp": "2026-12-04T09:50:46.138917+00:00",
+    "signal_id": "59e9c7ad",
+    "timestamp": "2026-12-04T18:29:39.063041+00:00",
     "asset": "BTC/USDT",
     "timeframe": "1h",
     "regime": "Trending Bear",
     "direction": "SELL",
-    "entry_low": 50717.2,
-    "entry_high": 52558.180487,
-    "stop_loss": 54802.493252,
-    "take_profit_1": 49060.960429,
-    "take_profit_2": 47404.720859,
+    "entry_low": 49801.1,
+    "entry_high": 51631.282651,
+    "stop_loss": 53662.161905,
+    "take_profit_1": 48216.989079,
+    "take_profit_2": 46632.878158,
     "risk_reward": 0.41,
-    "confidence": 96.3,
+    "confidence": 70.9,
     "strategies": [
       "Trend Following"
     ],
-    "ml_probability": 14.5,
+    "ml_probability": 27.8,
     "llm_sentiment": "Bearish",
     "reason": "[Trend Following] EMA stack aligned bearish (9<21<50<200) with ADX confirming trend strength; price holding below EMA21.",
-    "invalidation": "Close back above EMA50 (54802.493252) or ADX dropping under 18."
+    "invalidation": "Close back above EMA50 (53662.161905) or ADX dropping under 18."
   },
   "ETH/USDT::1h": {
-    "signal_id": "4b2cf423",
-    "timestamp": "2026-12-04T09:50:47.128934+00:00",
+    "signal_id": "1a467f1c",
+    "timestamp": "2026-12-04T18:29:40.157268+00:00",
     "asset": "ETH/USDT",
     "timeframe": "1h",
-    "regime": "Trending Bear",
-    "direction": "SELL",
-    "entry_low": 1548.22,
-    "entry_high": 1580.549763,
-    "stop_loss": 1606.164417,
-    "take_profit_1": 1510.193086,
-    "take_profit_2": 1472.166173,
-    "risk_reward": 0.66,
-    "confidence": 69.0,
-    "strategies": [
-      "Trend Following"
-    ],
-    "ml_probability": 17.4,
-    "llm_sentiment": "Bearish",
-    "reason": "[Trend Following] EMA stack aligned bearish (9<21<50<200) with ADX confirming trend strength; price holding below EMA21.",
-    "invalidation": "Close back above EMA50 (1606.164417) or ADX dropping under 18."
+    "regime": "Ranging",
+    "direction": "NEUTRAL",
+    "entry_low": null,
+    "entry_high": null,
+    "stop_loss": null,
+    "take_profit_1": null,
+    "take_profit_2": null,
+    "risk_reward": null,
+    "confidence": 0.0,
+    "strategies": [],
+    "ml_probability": null,
+    "llm_sentiment": "Neutral",
+    "reason": "Confluence found but confidence only 56% (< 60% threshold).",
+    "invalidation": ""
   }
 }

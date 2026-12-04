@@ -1690,9 +1690,9 @@
     "timeframe": "1h",
     "direction": "SELL",
     "entry_ref": 51943.0,
-    "stop_loss": 54802.493252,
-    "take_profit_1": 49060.960429,
-    "take_profit_2": 47404.720859,
+    "stop_loss": 53662.161905,
+    "take_profit_1": 48216.989079,
+    "take_profit_2": 46632.878158,
     "confidence": 91.4,
     "strategies": [
       "Trend Following",
@@ -1700,11 +1700,11 @@
     ],
     "ml_probability": 28.4,
     "opened_at": "2026-12-03T18:47:23.217371+00:00",
-    "bars_open": 15,
-    "status": "OPEN",
-    "closed_at": null,
-    "exit_price": null,
-    "pnl_pct": null
+    "bars_open": 24,
+    "status": "SL_HIT",
+    "closed_at": "2026-12-03T21:00:00+00:00",
+    "exit_price": 53662.161905,
+    "pnl_pct": -3.31
   },
   "81d64cde": {
     "signal_id": "81d64cde",

@@ -1,47 +1,46 @@
 {
   "BTC/USDT::1h": {
-    "signal_id": "44a6fa98",
-    "timestamp": "2026-12-03T18:47:23.217371+00:00",
+    "signal_id": "3f49947b",
+    "timestamp": "2026-12-04T09:50:46.138917+00:00",
     "asset": "BTC/USDT",
     "timeframe": "1h",
     "regime": "Trending Bear",
     "direction": "SELL",
-    "entry_low": 51943.0,
-    "entry_high": 55071.490075,
-    "stop_loss": 57156.069282,
-    "take_profit_1": 50227.870551,
-    "take_profit_2": 48512.741103,
-    "risk_reward": 0.33,
-    "confidence": 91.4,
+    "entry_low": 50717.2,
+    "entry_high": 52558.180487,
+    "stop_loss": 54802.493252,
+    "take_profit_1": 49060.960429,
+    "take_profit_2": 47404.720859,
+    "risk_reward": 0.41,
+    "confidence": 96.3,
     "strategies": [
-      "Trend Following",
-      "Momentum"
+      "Trend Following"
     ],
-    "ml_probability": 28.4,
+    "ml_probability": 14.5,
     "llm_sentiment": "Bearish",
-    "reason": "[Trend Following] EMA stack aligned bearish (9<21<50<200) with ADX confirming trend strength; price holding below EMA21. | [Momentum] RSI at 29.9 (strong bearish zone) with falling negative MACD histogram \u2014 downside momentum building.",
-    "invalidation": "Close back above EMA50 (57156.069282) or ADX dropping under 18."
+    "reason": "[Trend Following] EMA stack aligned bearish (9<21<50<200) with ADX confirming trend strength; price holding below EMA21.",
+    "invalidation": "Close back above EMA50 (54802.493252) or ADX dropping under 18."
   },
   "ETH/USDT::1h": {
-    "signal_id": "81d64cde",
-    "timestamp": "2026-12-03T18:47:24.386220+00:00",
+    "signal_id": "4b2cf423",
+    "timestamp": "2026-12-04T09:50:47.128934+00:00",
     "asset": "ETH/USDT",
     "timeframe": "1h",
     "regime": "Trending Bear",
     "direction": "SELL",
-    "entry_low": 1577.91,
-    "entry_high": 1596.036876,
-    "stop_loss": 1626.188659,
-    "take_profit_1": 1537.636428,
-    "take_profit_2": 1497.362855,
-    "risk_reward": 0.83,
-    "confidence": 84.9,
+    "entry_low": 1548.22,
+    "entry_high": 1580.549763,
+    "stop_loss": 1606.164417,
+    "take_profit_1": 1510.193086,
+    "take_profit_2": 1472.166173,
+    "risk_reward": 0.66,
+    "confidence": 69.0,
     "strategies": [
       "Trend Following"
     ],
-    "ml_probability": 29.8,
+    "ml_probability": 17.4,
     "llm_sentiment": "Bearish",
     "reason": "[Trend Following] EMA stack aligned bearish (9<21<50<200) with ADX confirming trend strength; price holding below EMA21.",
-    "invalidation": "Close back above EMA50 (1626.188659) or ADX dropping under 18."
+    "invalidation": "Close back above EMA50 (1606.164417) or ADX dropping under 18."
   }
 }

@@ -1690,9 +1690,9 @@
     "timeframe": "1h",
     "direction": "SELL",
     "entry_ref": 51943.0,
-    "stop_loss": 57156.069282,
-    "take_profit_1": 50227.870551,
-    "take_profit_2": 48512.741103,
+    "stop_loss": 54802.493252,
+    "take_profit_1": 49060.960429,
+    "take_profit_2": 47404.720859,
     "confidence": 91.4,
     "strategies": [
       "Trend Following",
@@ -1700,7 +1700,7 @@
     ],
     "ml_probability": 28.4,
     "opened_at": "2026-12-03T18:47:23.217371+00:00",
-    "bars_open": 0,
+    "bars_open": 15,
     "status": "OPEN",
     "closed_at": null,
     "exit_price": null,
@@ -1712,19 +1712,19 @@
     "timeframe": "1h",
     "direction": "SELL",
     "entry_ref": 1577.91,
-    "stop_loss": 1626.188659,
-    "take_profit_1": 1537.636428,
-    "take_profit_2": 1497.362855,
+    "stop_loss": 1606.164417,
+    "take_profit_1": 1510.193086,
+    "take_profit_2": 1472.166173,
     "confidence": 84.9,
     "strategies": [
       "Trend Following"
     ],
     "ml_probability": 29.8,
     "opened_at": "2026-12-03T18:47:24.386220+00:00",
-    "bars_open": 0,
-    "status": "OPEN",
-    "closed_at": null,
-    "exit_price": null,
-    "pnl_pct": null
+    "bars_open": 15,
+    "status": "SL_HIT",
+    "closed_at": "2026-12-03T20:00:00+00:00",
+    "exit_price": 1606.164417,
+    "pnl_pct": -1.791
   }
 }

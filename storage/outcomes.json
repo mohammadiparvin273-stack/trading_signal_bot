@@ -1763,7 +1763,7 @@
     ],
     "ml_probability": 7.1,
     "opened_at": "2026-12-05T23:28:25.766858+00:00",
-    "bars_open": 0,
+    "bars_open": 5,
     "status": "OPEN",
     "closed_at": null,
     "exit_price": null,

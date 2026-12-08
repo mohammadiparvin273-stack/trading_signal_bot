@@ -20,23 +20,25 @@
     "invalidation": ""
   },
   "ETH/USDT::1h": {
-    "signal_id": "c5d9ad2b",
-    "timestamp": "2026-12-06T04:08:59.523154+00:00",
+    "signal_id": "c122d336",
+    "timestamp": "2026-12-08T23:41:34.257378+00:00",
     "asset": "ETH/USDT",
     "timeframe": "1h",
     "regime": "Trending Bear",
-    "direction": "NEUTRAL",
-    "entry_low": null,
-    "entry_high": null,
-    "stop_loss": null,
-    "take_profit_1": null,
-    "take_profit_2": null,
-    "risk_reward": null,
-    "confidence": 0.0,
-    "strategies": [],
-    "ml_probability": null,
-    "llm_sentiment": "Neutral",
-    "reason": "No strategy found a valid setup on this bar.",
-    "invalidation": ""
+    "direction": "SELL",
+    "entry_low": 1435.11,
+    "entry_high": 1437.539711,
+    "stop_loss": 1467.20615,
+    "take_profit_1": 1403.01385,
+    "take_profit_2": 1370.917699,
+    "risk_reward": 1.0,
+    "confidence": 93.7,
+    "strategies": [
+      "Trend Following"
+    ],
+    "ml_probability": 32.2,
+    "llm_sentiment": "Bearish",
+    "reason": "[Trend Following] EMA stack aligned bearish (9<21<50<200) with ADX confirming trend strength; price holding below EMA21.",
+    "invalidation": "Close back above EMA50 (1441.727111) or ADX dropping under 18."
   }
 }

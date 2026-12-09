@@ -1784,10 +1784,10 @@
     ],
     "ml_probability": 32.2,
     "opened_at": "2026-12-08T23:41:34.257378+00:00",
-    "bars_open": 0,
-    "status": "OPEN",
-    "closed_at": null,
-    "exit_price": null,
-    "pnl_pct": null
+    "bars_open": 8,
+    "status": "TP1_HIT",
+    "closed_at": "2026-12-09T03:00:00+00:00",
+    "exit_price": 1403.01385,
+    "pnl_pct": 2.236
   }
 }

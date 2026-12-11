@@ -1,7 +1,7 @@
 {
   "__open_index__": {
     "ETH/USDT::1h": "c122d336",
-    "BTC/USDT::1h": "f440e822"
+    "BTC/USDT::1h": "194c309a"
   },
   "ce8a95e1": {
     "signal_id": "ce8a95e1",
@@ -1789,5 +1789,27 @@
     "closed_at": "2026-12-09T03:00:00+00:00",
     "exit_price": 1403.01385,
     "pnl_pct": 2.236
+  },
+  "194c309a": {
+    "signal_id": "194c309a",
+    "asset": "BTC/USDT",
+    "timeframe": "1h",
+    "direction": "SELL",
+    "entry_ref": 46631.3,
+    "stop_loss": 47964.068023,
+    "take_profit_1": 45861.157972,
+    "take_profit_2": 45091.015944,
+    "confidence": 72.5,
+    "strategies": [
+      "Trend Following",
+      "Momentum"
+    ],
+    "ml_probability": 19.6,
+    "opened_at": "2026-12-11T03:58:01.621290+00:00",
+    "bars_open": 0,
+    "status": "OPEN",
+    "closed_at": null,
+    "exit_price": null,
+    "pnl_pct": null
   }
 }

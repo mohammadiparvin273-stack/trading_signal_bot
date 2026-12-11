@@ -1,23 +1,26 @@
 {
   "BTC/USDT::1h": {
-    "signal_id": "e3320f8c",
-    "timestamp": "2026-12-06T04:08:58.618640+00:00",
+    "signal_id": "194c309a",
+    "timestamp": "2026-12-11T03:58:01.621290+00:00",
     "asset": "BTC/USDT",
     "timeframe": "1h",
     "regime": "Trending Bear",
-    "direction": "NEUTRAL",
-    "entry_low": null,
-    "entry_high": null,
-    "stop_loss": null,
-    "take_profit_1": null,
-    "take_profit_2": null,
-    "risk_reward": null,
-    "confidence": 0.0,
-    "strategies": [],
-    "ml_probability": null,
-    "llm_sentiment": "Neutral",
-    "reason": "No strategy found a valid setup on this bar.",
-    "invalidation": ""
+    "direction": "SELL",
+    "entry_low": 46631.3,
+    "entry_high": 47567.846929,
+    "stop_loss": 47964.068023,
+    "take_profit_1": 45861.157972,
+    "take_profit_2": 45091.015944,
+    "risk_reward": 0.58,
+    "confidence": 72.5,
+    "strategies": [
+      "Trend Following",
+      "Momentum"
+    ],
+    "ml_probability": 19.6,
+    "llm_sentiment": "Bullish",
+    "reason": "[Trend Following] EMA stack aligned bearish (9<21<50<200) with ADX confirming trend strength; price holding below EMA21. | [Momentum] RSI at 32.6 (strong bearish zone) with falling negative MACD histogram \u2014 downside momentum building.",
+    "invalidation": "Close back above EMA50 (47964.068023) or ADX dropping under 18."
   },
   "ETH/USDT::1h": {
     "signal_id": "dc96e479",

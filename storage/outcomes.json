@@ -1891,10 +1891,10 @@
     ],
     "ml_probability": 17.2,
     "opened_at": "2026-12-18T14:08:39.422570+00:00",
-    "bars_open": 0,
-    "status": "OPEN",
-    "closed_at": null,
-    "exit_price": null,
-    "pnl_pct": null
+    "bars_open": 4,
+    "status": "SL_HIT",
+    "closed_at": "2026-12-18T15:00:00+00:00",
+    "exit_price": 44918.048537,
+    "pnl_pct": -1.92
   }
 }

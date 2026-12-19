@@ -20,25 +20,25 @@
     "invalidation": ""
   },
   "ETH/USDT::1h": {
-    "signal_id": "1b9026c7",
-    "timestamp": "2026-12-19T17:23:30.890421+00:00",
+    "signal_id": "849e479b",
+    "timestamp": "2026-12-19T20:23:42.770438+00:00",
     "asset": "ETH/USDT",
     "timeframe": "1h",
     "regime": "Trending Bull",
     "direction": "BUY",
-    "entry_low": 1547.722102,
-    "entry_high": 1557.38,
-    "stop_loss": 1508.497147,
-    "take_profit_1": 1578.775073,
-    "take_profit_2": 1600.170146,
-    "risk_reward": 0.44,
-    "confidence": 62.9,
+    "entry_low": 1547.208552,
+    "entry_high": 1547.48,
+    "stop_loss": 1512.694588,
+    "take_profit_1": 1567.831928,
+    "take_profit_2": 1588.183856,
+    "risk_reward": 0.59,
+    "confidence": 65.7,
     "strategies": [
       "Trend Following"
     ],
-    "ml_probability": 21.0,
+    "ml_probability": 31.0,
     "llm_sentiment": "Bullish",
     "reason": "[Trend Following] EMA stack aligned bullish (9>21>50>200) with ADX confirming trend strength; price holding above EMA21.",
-    "invalidation": "Daily/period close back below EMA50 (1508.497147) or ADX dropping under 18."
+    "invalidation": "Daily/period close back below EMA50 (1512.694588) or ADX dropping under 18."
   }
 }

@@ -38,15 +38,15 @@
 <body>
   <div class="top-bar">
     <h1>Trading Signal Bot - Dashboard</h1>
-    <span class="freshness" id="freshness" data-generated="2026-12-19T01:40:21.619002+00:00">آخرین ساخت: 2026-12-19 01:40 UTC</span>
+    <span class="freshness" id="freshness" data-generated="2026-12-19T06:56:54.083327+00:00">آخرین ساخت: 2026-12-19 06:56 UTC</span>
   </div>
   <div class="muted">این صفحه هر بار که ربات اجرا می‌شود (هر ۱۵ دقیقه) خودکار بازسازی می‌شود و هر ۵ دقیقه خودش را Refresh می‌کند. فقط تحلیل و سیگنال نشان می‌دهد؛ هیچ معامله‌ای اجرا نمی‌شود.</div>
 
   <div class="section">
     <h2>عملکرد واقعی سیگنال‌های ارسال‌شده</h2>
     <div class="stats">
-      <div class="stat">کل سیگنال<b>96</b></div>
-      <div class="stat">در حال انتظار<b style="color:#3b82f6">0</b></div>
+      <div class="stat">کل سیگنال<b>97</b></div>
+      <div class="stat">در حال انتظار<b style="color:#3b82f6">1</b></div>
       <div class="stat">به هدف رسیده<b style="color:#16a34a">31</b></div>
       <div class="stat">حد ضرر خورده<b style="color:#dc2626">51</b></div>
       <div class="stat">منقضی‌شده<b style="color:#a16207">0</b></div>
@@ -103,7 +103,7 @@
           </div>
           <div class="card-body">
             <div>Regime: <b>Ranging</b></div>
-            <div>قیمت فعلی: <b>47125.4</b></div>
+            <div>قیمت فعلی: <b>47050.4</b></div>
             <div>Confidence: <b>0.0%</b></div>
             <div>Entry: None - None</div>
             <div>SL: None | TP1: None</div>
@@ -115,16 +115,16 @@
           <div class="card-header">
             <span class="asset">ETH/USDT</span>
             <span class="tf">1h</span>
-            <span class="badge" style="background:#6b7280">NEUTRAL</span>
+            <span class="badge" style="background:#16a34a">BUY</span>
           </div>
           <div class="card-body">
-            <div>Regime: <b>Trending Bear</b></div>
-            <div>قیمت فعلی: <b>1566.77</b></div>
-            <div>Confidence: <b>0.0%</b></div>
-            <div>Entry: None - None</div>
-            <div>SL: None | TP1: None</div>
-            <div>R:R: 1:None</div>
-            <div class="muted">ID 3b306315 - 2026-12-17T01:03:38.943877+00:00</div>
+            <div>Regime: <b>Trending Bull</b></div>
+            <div>قیمت فعلی: <b>1565.51</b></div>
+            <div>Confidence: <b>64.3%</b></div>
+            <div>Entry: 1517.832441 - 1565.51</div>
+            <div>SL: 1477.500924 | TP1: 1594.02097</div>
+            <div>R:R: 1:0.32</div>
+            <div class="muted">ID 952aec73 - 2026-12-19T06:56:52.707769+00:00</div>
           </div>
         </div></div>
   </div>
@@ -137,11 +137,11 @@
   <div class="section">
     <h2>نتیجه‌ی هر سیگنال (چی شد؟)</h2>
     <div class="stats">
-      <div class="stat">تعداد کل اجراها<b>910</b></div>
-      <div class="stat">سیگنال ارسال‌شده<b>311</b></div>
-      <div class="stat">BUY<b style="color:#16a34a">9</b></div>
+      <div class="stat">تعداد کل اجراها<b>912</b></div>
+      <div class="stat">سیگنال ارسال‌شده<b>312</b></div>
+      <div class="stat">BUY<b style="color:#16a34a">10</b></div>
       <div class="stat">SELL<b style="color:#dc2626">252</b></div>
-      <div class="stat">NEUTRAL<b style="color:#9ca3af">649</b></div>
+      <div class="stat">NEUTRAL<b style="color:#9ca3af">650</b></div>
     </div>
     <div class="table-wrap">
     <table>
@@ -150,6 +150,18 @@
         <th>وضعیت</th><th>سود/زیان</th><th>زمان بسته‌شدن</th>
       </tr>
       
+        <tr>
+          <td>2026-12-19T06:56</td>
+          <td>ETH/USDT</td>
+          <td><span class="badge small" style="background:#16a34a">BUY</span></td>
+          <td class="muted">Trend Following</td>
+          <td>1565.51</td>
+          <td>1477.500924</td>
+          <td>1594.02097</td>
+          <td><span class="badge small" style="background:#3b82f6">در حال انتظار</span></td>
+          <td>-</td>
+          <td class="muted">-</td>
+        </tr>
         <tr>
           <td>2026-12-18T14:08</td>
           <td>BTC/USDT</td>
@@ -1310,7 +1322,7 @@
     <h2>حجم دیتای ذخیره‌شده برای آموزش مدل</h2>
     <table>
       <tr><th>فایل (نماد_تایم‌فریم)</th><th>تعداد کندل ذخیره‌شده</th></tr>
-      <tr><td>BTC_USDT_1h</td><td>3102</td></tr><tr><td>ETH_USDT_1h</td><td>3102</td></tr>
+      <tr><td>BTC_USDT_1h</td><td>3107</td></tr><tr><td>ETH_USDT_1h</td><td>3107</td></tr>
     </table>
   </div>
 
@@ -1323,6 +1335,30 @@
         <th>Confidence</th><th>ML%</th><th>قیمت</th><th>ارسال شد؟</th><th>استراتژی</th><th>دلیل</th>
       </tr>
       
+        <tr>
+          <td>2026-12-19T06:56:53</td>
+          <td>ETH/USDT</td>
+          <td><span class="badge small" style="background:#16a34a">BUY</span></td>
+          <td>Trending Bull</td>
+          <td>64.3</td>
+          <td>26.1</td>
+          <td>1565.51</td>
+          <td>بله</td>
+          <td class="muted">Trend Following</td>
+          <td class="muted">[Trend Following] EMA stack aligned bullish (9>21>50>200) with ADX confirming trend strength; price holding above EMA21.</td>
+        </tr>
+        <tr>
+          <td>2026-12-19T06:56:52</td>
+          <td>BTC/USDT</td>
+          <td><span class="badge small" style="background:#6b7280">NEUTRAL</span></td>
+          <td>Ranging</td>
+          <td>0.0</td>
+          <td>None</td>
+          <td>47050.4</td>
+          <td>-</td>
+          <td class="muted"></td>
+          <td class="muted">No strategy found a valid setup on this bar.</td>
+        </tr>
         <tr>
           <td>2026-12-19T01:40:21</td>
           <td>ETH/USDT</td>
@@ -3699,30 +3735,6 @@
           <td class="muted">Trend Following</td>
           <td class="muted">[Trend Following] EMA stack aligned bearish (9<21<50<200) with ADX confirming trend strength; price holding below EMA21.</td>
         </tr>
-        <tr>
-          <td>2026-11-13T15:45:39</td>
-          <td>ETH/USDT</td>
-          <td><span class="badge small" style="background:#dc2626">SELL</span></td>
-          <td>Trending Bear</td>
-          <td>91.2</td>
-          <td>39.5</td>
-          <td>1920.32</td>
-          <td>بله</td>
-          <td class="muted">Trend Following</td>
-          <td class="muted">[Trend Following] EMA stack aligned bearish (9<21<50<200) with ADX confirming trend strength; price holding below EMA21.</td>
-        </tr>
-        <tr>
-          <td>2026-11-13T15:45:38</td>
-          <td>BTC/USDT</td>
-          <td><span class="badge small" style="background:#dc2626">SELL</span></td>
-          <td>Trending Bear</td>
-          <td>98.3</td>
-          <td>19.1</td>
-          <td>68241.5</td>
-          <td>بله</td>
-          <td class="muted">Trend Following</td>
-          <td class="muted">[Trend Following] EMA stack aligned bearish (9<21<50<200) with ADX confirming trend strength; price holding below EMA21.</td>
-        </tr>
     </table>
     </div>
   </div>
@@ -3731,10 +3743,10 @@
   new Chart(document.getElementById('confChart'), {
     type: 'line',
     data: {
-      labels: ["2026-12-06T21:24", "2026-12-06T21:24", "2026-12-07T02:43", "2026-12-07T02:43", "2026-12-07T12:07", "2026-12-07T12:07", "2026-12-08T01:54", "2026-12-08T01:54", "2026-12-08T12:28", "2026-12-08T12:28", "2026-12-08T23:41", "2026-12-08T23:41", "2026-12-09T07:56", "2026-12-09T07:56", "2026-12-09T22:53", "2026-12-09T22:53", "2026-12-10T10:54", "2026-12-10T10:54", "2026-12-11T03:58", "2026-12-11T03:58", "2026-12-11T20:21", "2026-12-11T20:21", "2026-12-12T10:38", "2026-12-12T10:38", "2026-12-13T02:18", "2026-12-13T02:18", "2026-12-13T16:17", "2026-12-13T16:17", "2026-12-14T06:35", "2026-12-14T06:35", "2026-12-15T02:39", "2026-12-15T02:39", "2026-12-15T22:07", "2026-12-15T22:07", "2026-12-16T09:49", "2026-12-16T09:49", "2026-12-16T19:42", "2026-12-16T19:42", "2026-12-17T01:03", "2026-12-17T01:03", "2026-12-17T07:11", "2026-12-17T07:11", "2026-12-17T14:17", "2026-12-17T14:17", "2026-12-17T19:09", "2026-12-17T19:09", "2026-12-17T22:47", "2026-12-17T22:47", "2026-12-18T01:50", "2026-12-18T01:50", "2026-12-18T07:25", "2026-12-18T07:25", "2026-12-18T14:08", "2026-12-18T14:08", "2026-12-18T18:51", "2026-12-18T18:51", "2026-12-18T22:31", "2026-12-18T22:31", "2026-12-19T01:40", "2026-12-19T01:40"],
+      labels: ["2026-12-07T02:43", "2026-12-07T02:43", "2026-12-07T12:07", "2026-12-07T12:07", "2026-12-08T01:54", "2026-12-08T01:54", "2026-12-08T12:28", "2026-12-08T12:28", "2026-12-08T23:41", "2026-12-08T23:41", "2026-12-09T07:56", "2026-12-09T07:56", "2026-12-09T22:53", "2026-12-09T22:53", "2026-12-10T10:54", "2026-12-10T10:54", "2026-12-11T03:58", "2026-12-11T03:58", "2026-12-11T20:21", "2026-12-11T20:21", "2026-12-12T10:38", "2026-12-12T10:38", "2026-12-13T02:18", "2026-12-13T02:18", "2026-12-13T16:17", "2026-12-13T16:17", "2026-12-14T06:35", "2026-12-14T06:35", "2026-12-15T02:39", "2026-12-15T02:39", "2026-12-15T22:07", "2026-12-15T22:07", "2026-12-16T09:49", "2026-12-16T09:49", "2026-12-16T19:42", "2026-12-16T19:42", "2026-12-17T01:03", "2026-12-17T01:03", "2026-12-17T07:11", "2026-12-17T07:11", "2026-12-17T14:17", "2026-12-17T14:17", "2026-12-17T19:09", "2026-12-17T19:09", "2026-12-17T22:47", "2026-12-17T22:47", "2026-12-18T01:50", "2026-12-18T01:50", "2026-12-18T07:25", "2026-12-18T07:25", "2026-12-18T14:08", "2026-12-18T14:08", "2026-12-18T18:51", "2026-12-18T18:51", "2026-12-18T22:31", "2026-12-18T22:31", "2026-12-19T01:40", "2026-12-19T01:40", "2026-12-19T06:56", "2026-12-19T06:56"],
       datasets: [{
         label: 'Confidence %',
-        data: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 93.7, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 72.5, 0.0, 79.7, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 79.7, 72.3, 69.0, 0.0, 82.7, 65.5, 86.3, 77.4, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 69.4, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+        data: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 93.7, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 72.5, 0.0, 79.7, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 79.7, 72.3, 69.0, 0.0, 82.7, 65.5, 86.3, 77.4, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 69.4, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 64.3],
         borderColor: '#3b82f6',
         backgroundColor: 'rgba(59,130,246,0.15)',
         tension: 0.25,

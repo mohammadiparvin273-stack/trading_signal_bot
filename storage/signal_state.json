@@ -1,23 +1,25 @@
 {
   "BTC/USDT::1h": {
-    "signal_id": "b0360020",
-    "timestamp": "2026-12-18T18:51:39.623411+00:00",
+    "signal_id": "5d7a70a4",
+    "timestamp": "2026-12-21T11:23:41.645992+00:00",
     "asset": "BTC/USDT",
     "timeframe": "1h",
-    "regime": "Ranging",
-    "direction": "NEUTRAL",
-    "entry_low": null,
-    "entry_high": null,
-    "stop_loss": null,
-    "take_profit_1": null,
-    "take_profit_2": null,
-    "risk_reward": null,
-    "confidence": 0.0,
-    "strategies": [],
-    "ml_probability": null,
+    "regime": "Trending Bear",
+    "direction": "SELL",
+    "entry_low": 45264.1,
+    "entry_high": 45890.32186,
+    "stop_loss": 46150.137839,
+    "take_profit_1": 44709.937938,
+    "take_profit_2": 44155.775875,
+    "risk_reward": 0.63,
+    "confidence": 77.6,
+    "strategies": [
+      "Trend Following"
+    ],
+    "ml_probability": 23.6,
     "llm_sentiment": "Neutral",
-    "reason": "Confluence found but confidence only 30% (< 60% threshold).",
-    "invalidation": ""
+    "reason": "[Trend Following] EMA stack aligned bearish (9<21<50<200) with ADX confirming trend strength; price holding below EMA21.",
+    "invalidation": "Close back above EMA50 (46150.137839) or ADX dropping under 18."
   },
   "ETH/USDT::1h": {
     "signal_id": "6c9be1b5",

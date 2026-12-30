@@ -1954,11 +1954,11 @@
     ],
     "ml_probability": 24.4,
     "opened_at": "2026-12-29T16:42:43.305442+00:00",
-    "bars_open": 10,
-    "status": "OPEN",
-    "closed_at": null,
-    "exit_price": null,
-    "pnl_pct": null
+    "bars_open": 18,
+    "status": "SL_HIT",
+    "closed_at": "2026-12-30T05:00:00+00:00",
+    "exit_price": 48554.586857,
+    "pnl_pct": -1.006
   },
   "968161ad": {
     "signal_id": "968161ad",
@@ -1975,10 +1975,10 @@
     ],
     "ml_probability": 25.7,
     "opened_at": "2026-12-29T16:42:44.328016+00:00",
-    "bars_open": 10,
-    "status": "OPEN",
-    "closed_at": null,
-    "exit_price": null,
-    "pnl_pct": null
+    "bars_open": 18,
+    "status": "SL_HIT",
+    "closed_at": "2026-12-30T05:00:00+00:00",
+    "exit_price": 1557.284289,
+    "pnl_pct": -1.103
   }
 }

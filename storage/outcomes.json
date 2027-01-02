@@ -1,7 +1,7 @@
 {
   "__open_index__": {
     "ETH/USDT::1h": "684b75d0",
-    "BTC/USDT::1h": "c649cfed"
+    "BTC/USDT::1h": "b0c96be6"
   },
   "ce8a95e1": {
     "signal_id": "ce8a95e1",
@@ -1996,7 +1996,28 @@
     ],
     "ml_probability": 46.6,
     "opened_at": "2026-12-31T03:12:38.938999+00:00",
-    "bars_open": 40,
+    "bars_open": 45,
+    "status": "SL_HIT",
+    "closed_at": "2027-01-01T21:00:00+00:00",
+    "exit_price": 1576.022935,
+    "pnl_pct": -4.125
+  },
+  "b0c96be6": {
+    "signal_id": "b0c96be6",
+    "asset": "BTC/USDT",
+    "timeframe": "1h",
+    "direction": "SELL",
+    "entry_ref": 46749.1,
+    "stop_loss": 47457.854914,
+    "take_profit_1": 45868.190172,
+    "take_profit_2": 44987.280345,
+    "confidence": 65.1,
+    "strategies": [
+      "Breakout"
+    ],
+    "ml_probability": 44.2,
+    "opened_at": "2027-01-02T00:39:37.455365+00:00",
+    "bars_open": 0,
     "status": "OPEN",
     "closed_at": null,
     "exit_price": null,
